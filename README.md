@@ -94,12 +94,12 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sirawit-Thong&show_icons=true&hide_border=true&border_radius=13&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Sirawit-Thong&show_icons=true&hide_border=true&border_radius=13&theme=tokyonight" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=Sirawit-Thong&hide_border=true&border_radius=13&theme=tokyonight" alt="GitHub streak" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sirawit-Thong&layout=compact&langs_count=6&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sirawit-Thong&layout=compact&langs_count=6&hide_border=true&theme=tokyonight" alt="Top languages" />
 </div>
 
 ---
@@ -107,7 +107,7 @@
 ## 🏆 Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Sirawit-Thong&theme=onedark&no-frame=true&column=4&margin-w=10" alt="GitHub trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=Sirawit-Thong&theme=onedark&no-frame=true&column=4&margin-w=10" alt="GitHub trophies" />
 </div>
 
 ---
