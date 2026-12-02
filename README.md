@@ -6,7 +6,7 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/Sirawit-Thong?style=flat-square&label=followers&logo=github&logoColor=white&color=6366f1)](https://github.com/Sirawit-Thong)
 [![Total stars](https://img.shields.io/github/stars/Sirawit-Thong?style=flat-square&label=stars&logo=github&logoColor=white&color=f59e0b)](https://github.com/Sirawit-Thong?tab=stars)
-[![Profile views](https://img.shields.io/profile-views?style=flat-square&label=views&logo=github&logoColor=white&color=10b981)](https://github.com/Sirawit-Thong)
+[![Profile views](https://komarev.com/ghpvc/?username=Sirawit-Thong&label=views&color=10b981&style=flat-square)](https://github.com/Sirawit-Thong)
 
 </div>
 
@@ -48,7 +48,7 @@
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-0EA5E9?style=flat-square)
 
 ### 🤖 AI & Tools
 ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
@@ -63,8 +63,8 @@
 ## 📌 โปรเจกต์เด่น
 
 <table>
-  <tr>
-    <td width="50%">
+<tr>
+<td width="50%">
 
 ### 🎙️ [VoiceType](https://github.com/Sirawit-Thong/VoiceType)
 
@@ -74,8 +74,8 @@
 
 [📦 GitHub](https://github.com/Sirawit-Thong/VoiceType) · [⬇️ Download](https://github.com/Sirawit-Thong/VoiceType/releases/latest)
 
-    </td>
-    <td width="50%">
+</td>
+<td width="50%">
 
 ### 🎬 [MovieSeriesTracker](https://github.com/Sirawit-Thong/MovieSeriesTracker)
 
@@ -85,8 +85,8 @@
 
 [📦 GitHub](https://github.com/Sirawit-Thong/MovieSeriesTracker) · [🌐 Live Demo](https://movie-series-tracker.vercel.app)
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ---
